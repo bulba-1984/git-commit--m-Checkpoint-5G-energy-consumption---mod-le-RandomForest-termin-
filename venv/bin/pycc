@@ -1,0 +1,3 @@
+#!/Users/admin/5G_energy_project/venv/bin/python3
+from numba.pycc import main
+main()
